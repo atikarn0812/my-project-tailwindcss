@@ -34,7 +34,9 @@ function Footerbar() {
           />
         </Link>
       </div>
-      <p className="text-center">Copyright ©2020 All rights reserved</p>
+      <p className="text-center text-green-600">
+        Copyright ©2020 All rights reserved
+      </p>
     </div>
   );
 }

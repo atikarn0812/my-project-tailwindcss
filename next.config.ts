@@ -5,12 +5,12 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "scontent.fbkk13-2.fna.fbcdn.net",
+        hostname: "encrypted-tbn0.gstatic.com",
         pathname: "/**",
       },
       {
         protocol: "https",
-        hostname: "encrypted-tbn0.gstatic.com",
+        hostname: "miro.medium.com",
         pathname: "/**",
       },
       {

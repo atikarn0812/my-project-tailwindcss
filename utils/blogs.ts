@@ -1,4 +1,12 @@
-export const blogs = [
+interface typeBlogs {
+  id: number;
+  title: string;
+  date: string;
+  category: string;
+  description: string;
+}
+
+export const blogs: typeBlogs[] = [
   {
     id: 1,
     title: "Making a design system from scratch",

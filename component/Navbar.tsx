@@ -21,7 +21,11 @@ function Navbar() {
         {statuslinks && (
           <div className="absolute right-0 top-10 flex flex-col bg-white shadow-sm rounded-lg text-sm p-2.5">
             {navlinks.map((link, index) => (
-              <Link key={index} href={link.href}>
+              <Link
+                key={index}
+                href={link.href}
+                onClick={() => setStatuslinks(false)}
+              >
                 {link.label}
               </Link>
             ))}
@@ -36,7 +40,7 @@ function Navbar() {
             <Link
               key={index}
               href={link.href}
-              className={`transition duration-75 ease- hover:scale-105 hover:text-green-600 ${isActive ? "text-green-600" : "text-black"}`}
+              className={`transition duration-75 ease-out hover:scale-105 hover:text-green-600 ${isActive ? "text-green-600" : "text-black"}`}
             >
               {link.label}
             </Link>

@@ -17,8 +17,8 @@ export const FeaturedWorks: typeBlocks[] = [
     description:
       "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDhEzDkaFUgVZHKiUbfy2dma6zBdLWeGYD7Py5xOj8wQ&s=10",
-    href: "https://www.justinmind.com/ui-design/dashboard-design-best-practices-ux",
+      "https://miro.medium.com/v2/resize:fit:1400/1*rQ3d_dKG7V2JhX8SrUjs6g.png",
+    href: "https://uxplanet.org/heres-how-i-designed-this-dashboard-fb1e09926859",
   },
   {
     id: 2,

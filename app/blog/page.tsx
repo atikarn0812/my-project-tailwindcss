@@ -3,7 +3,7 @@ import { blogs } from "@/utils/blogs";
 function page() {
   return (
     <div className="mx-auto w-full max-w-4xl px-4 flex flex-col">
-      <h1 className="font-bold text-4xl py-8">Blog</h1>
+      <h1 className="font-bold text-4xl py-8 text-green-600">Blog</h1>
       {blogs.map((item) => (
         <div
           key={item.id}

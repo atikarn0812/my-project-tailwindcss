@@ -15,36 +15,19 @@ function Posts() {
         </Link>
       </div>
       <div className="grid md:grid-cols-12 gap-3 ">
-        <div className="md:col-span-6  p-3.5 flex flex-col bg-white">
-          {blogs.map(
-            (item, index) =>
-              index === 0 && (
-                <div key={item.id} className="flex flex-col gap-y-3">
-                  <h3 className="font-bold text-2xl">{item.title}</h3>
-                  <div className="flex gap-2.5">
-                    <p className="border-r pr-2.5">{item.date}</p>
-                    <p>{item.category}</p>
-                  </div>
-                  <p className="text-sm">{item.description}</p>
-                </div>
-              ),
-          )}
-        </div>
-        <div className="md:col-span-6  p-3.5 flex flex-col gap-y-2 bg-white">
-          {blogs.map(
-            (item, index) =>
-              index === 1 && (
-                <div key={item.id} className="flex flex-col gap-y-3">
-                  <h3 className="font-bold text-2xl">{item.title}</h3>
-                  <div className="flex gap-2.5">
-                    <p className="border-r pr-2.5">{item.date}</p>
-                    <p>{item.category}</p>
-                  </div>
-                  <p className="text-sm">{item.description}</p>
-                </div>
-              ),
-          )}
-        </div>
+        {blogs.slice(0, 2).map((item) => (
+          <div
+            key={item.id}
+            className="md:col-span-6  p-3.5 flex flex-col bg-white gap-y-3"
+          >
+            <h3 className="font-bold text-2xl">{item.title}</h3>
+            <div className="flex gap-2.5">
+              <p className="border-r pr-2.5">{item.date}</p>
+              <p>{item.category}</p>
+            </div>
+            <p className="text-sm">{item.description}</p>
+          </div>
+        ))}
       </div>
     </div>
   );
